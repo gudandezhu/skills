@@ -1,0 +1,14 @@
+{
+  "eval_id": 1,
+  "eval_name": "nodejs-fizzbuzz",
+  "prompt": "这个 Node.js 程序 tests/fixtures/nodejs/buggy_fizzbuzz.js 输出不对，帮我调试一下为什么 fizzbuzz 结果不对",
+  "assertions": [
+    {"name": "uses_aidebug_start", "description": "使用了 aidebug start 命令启动程序"},
+    {"name": "sets_breakpoint", "description": "设了断点（aidebug break）"},
+    {"name": "gets_context", "description": "获取了变量/调用栈（aidebug context 或 locals + stack）"},
+    {"name": "stops_session", "description": "结束后执行了 aidebug stop"},
+    {"name": "has_raw_data_layer", "description": "输出包含原始数据层（aidebug 返回的 JSON 数据）"},
+    {"name": "has_diagnosis_summary", "description": "输出包含诊断摘要层（问题定位 + 根因 + 修复建议）"},
+    {"name": "identifies_fizzbuzz_bug", "description": "正确识别了 fizzbuzz 的逻辑 bug（如条件顺序问题）"}
+  ]
+}

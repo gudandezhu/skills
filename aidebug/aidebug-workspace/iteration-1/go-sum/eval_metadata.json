@@ -1,0 +1,14 @@
+{
+  "eval_id": 3,
+  "eval_name": "go-sum",
+  "prompt": "Go 程序 tests/fixtures/go/buggy_sum.go 算出来的总和不对，帮我 debug 看看哪里出了问题",
+  "assertions": [
+    {"name": "uses_aidebug_start", "description": "使用了 aidebug start 启动 Go 程序"},
+    {"name": "sets_breakpoint", "description": "设了断点"},
+    {"name": "gets_context", "description": "获取了变量/调用栈"},
+    {"name": "stops_session", "description": "结束后执行了 aidebug stop"},
+    {"name": "has_raw_data_layer", "description": "输出包含原始数据层"},
+    {"name": "has_diagnosis_summary", "description": "输出包含诊断摘要层"},
+    {"name": "identifies_sum_bug", "description": "正确识别了 sum 计算的 bug"}
+  ]
+}

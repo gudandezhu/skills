@@ -1,0 +1,23 @@
+{
+  "skill_name": "aidebug",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "这个 Node.js 程tests/fixtures/nodejs/buggy_fizzbuzz.js 输出不对，帮我调试一下为什么 fizzbuzz 结果不对",
+      "expected_output": "启动 aidebug start → 设断点 → await → context → 输出原始数据和诊断摘要，指出 fizzbuzz 的逻辑问题",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我的 Python 二分搜索有 bug，tests/fixtures/python/buggy_binary_search.py 搜索结果不正确，排查一下",
+      "expected_output": "用 aidebug start --lang python 启动 → 在关键行设断点 → 查看变量值 → 输出分层诊断报告",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Go 程序 tests/fixtures/go/buggy_sum.go 算出来的总和不对，帮我 debug 看看哪里出了问题",
+      "expected_output": "aidebug start buggy_sum.go → 设断点在关键计算行 → context 获取变量 → 诊断摘要指出 sum 计算逻辑错误",
+      "files": []
+    }
+  ]
+}

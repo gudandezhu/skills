@@ -1,0 +1,14 @@
+{
+  "eval_id": 2,
+  "eval_name": "python-binary-search",
+  "prompt": "我的 Python 二分搜索有 bug，tests/fixtures/python/buggy_binary_search.py 搜索结果不正确，排查一下",
+  "assertions": [
+    {"name": "uses_aidebug_start", "description": "使用了 aidebug start --lang python 启动程序"},
+    {"name": "sets_breakpoint", "description": "设了断点"},
+    {"name": "gets_context", "description": "获取了变量/调用栈"},
+    {"name": "stops_session", "description": "结束后执行了 aidebug stop"},
+    {"name": "has_raw_data_layer", "description": "输出包含原始数据层"},
+    {"name": "has_diagnosis_summary", "description": "输出包含诊断摘要层"},
+    {"name": "identifies_binary_search_bug", "description": "正确识别了二分搜索的 bug"}
+  ]
+}
