@@ -1,6 +1,6 @@
 # AI知识库索引
 
-共 14 条知识
+共 15 条知识
 
 ## 按标签分组
 
@@ -97,3 +97,12 @@
 
 ### 维护
 - [014] CLAUDE.md四种坏写法 → 014-CLAUDE.md四种坏写法.md
+
+### agent-browser
+- [015] agent-browser eval 用IIFE避免全局变量冲突 → 015-agent-browser-eval-IIFE.md
+
+### 浏览器采集
+- [015] agent-browser eval 用IIFE避免全局变量冲突 → 015-agent-browser-eval-IIFE.md
+
+### 踩坑
+- [015] agent-browser eval 用IIFE避免全局变量冲突 → 015-agent-browser-eval-IIFE.md
